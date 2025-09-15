@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "GraphQLApi",
+    "displayName": "find_product_user115"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "806629b1-bfd6-b9e0-4ef2-41d2fabb5c73"
+  }
+}
